@@ -1,0 +1,9 @@
+opencv-python
+numpy
+cmake
+dlib>=19.3.0
+face_recognition_models
+Click>=6.0
+Pillow
+git+https://github.com/ageitgey/face_recognition_models
+setuptools==68.0.0
